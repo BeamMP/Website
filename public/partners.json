@@ -82,14 +82,11 @@
     "website": "https://www.ravenodes.com/beammp-hosting",
     "from": "$1.00/mo",
     "logo": "/partner_logos/RaveNodes.png"
-<<<<<<< Updated upstream
-=======
   },
   {
     "name": "Voltra",
     "website": "https://voltra.gg/beammp-hosting",
     "from": "$3.99/mo",
     "logo": "/partner_logos/Voltra-full-logo-transparent.png"
->>>>>>> Stashed changes
   }
 ]
